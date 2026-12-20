@@ -37,25 +37,41 @@ I'm building an autonomous software engineering factory focused on **determinist
 ## 🛠️ Toolbox
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,ts,nodejs,java,spring,kafka,redis,postgres&perline=8" alt="React, TypeScript, Node.js, Java, Spring, Kafka, Redis, PostgreSQL" /><br>
-  <img src="https://skillicons.dev/icons?i=kubernetes,docker,gcp,githubactions,bash,nestjs,graphql,grafana&perline=8" alt="Kubernetes, Docker, Google Cloud, GitHub Actions, Bash, NestJS, GraphQL, Grafana" />
+  <b>⚛️ Frontend & UI Ecosystem</b><br>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,materialui,styledcomponents,vite,webpack&perline=8" alt="React, Next.js, TypeScript, Tailwind, MUI, Styled Components, Vite, Webpack" />
+</p>
+
+<p align="center">
+  <b>☕ 🟢 Backend, Systems & Persistence</b><br>
+  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,nestjs,express,postgres,sqlite,redis&perline=8" alt="Java, Spring, Node.js, NestJS, Express, PostgreSQL, SQLite, Redis" />
+</p>
+
+<p align="center">
+  <b>☁️ 🐳 Cloud, DevOps & Event Streaming</b><br>
+  <img src="https://skillicons.dev/icons?i=kubernetes,docker,gcp,aws,githubactions,bash,kafka,rabbitmq&perline=8" alt="Kubernetes, Docker, GCP, AWS, GitHub Actions, Bash, Kafka, RabbitMQ" />
+</p>
+
+<p align="center">
+  <b>🧪 🛠️ Architecture, Tooling & Testing</b><br>
+  <img src="https://skillicons.dev/icons?i=pnpm,git,linux,nginx,graphql,supabase,jest,vitest&perline=8" alt="pnpm, Git, Linux, NGINX, GraphQL, Supabase, Jest, Vitest" />
 </p>
 
 <details>
-<summary>📦 <b>Full stack & competencies</b></summary>
+<summary>📦 <b>Full stack & competencies (Expanded view)</b></summary>
 <br>
 
-| Area | Tools & Ecosystems |
+| Area | Technologies & Tools |
 | --- | --- |
-| **Frontend** | React, TypeScript, MUI, React Router, TanStack Query, Zustand, MobX, React Hook Form, Zod |
-| **Backend & Runtime** | Java 21, Node.js, Spring Boot, Spring Cloud, Vert.x, RxJava 3, Dagger 2, NestJS, OpenAPI |
-| **Architecture** | Hexagonal, BFF, Microservices, Event-Driven, Reactive Systems, Monorepos (Nx, Bazel) |
-| **DevOps & Cloud** | Kubernetes, k3d, Docker, Helm, Google Cloud Platform (GCP), NGINX |
-| **Automation & CI/CD** | GitHub Actions, Jenkins, Bash scripting, deterministic harness scripts, automated release workflows |
-| **Messaging & Cache** | Apache Kafka, Redis, RabbitMQ |
-| **Testing & Quality** | Jest, Testing Library, Playwright, MSW, JUnit, Mockito, SonarQube |
-| **Observability** | Grafana Faro, Prometheus, Micrometer, Jaeger, Sentry |
-| **Autonomous AI Engineering** | Multi-agent runtrees, external Docker executors (C-006), Git CAS/quarantine kernels, MCP, A2UI, RAG |
+| ⚛️ **Frontend & Mobile** | React, Next.js, React Native, TypeScript, Material UI (MUI), Tailwind CSS, Emotion, Styled Components, Vite, Webpack, TanStack Query, Zustand, MobX, React Hook Form, Zod, Framer Motion, i18next |
+| ☕ **Backend & Runtimes** | Java 21, Node.js, NestJS, Express, Spring Boot, Spring Cloud, Vert.x (reactive, frameworkless), RxJava 3, Dagger 2, TypeORM, RxJS, OpenAPI / Swagger |
+| 🤖 **Autonomous AI Engineering** | Multi-agent execution runtimes, external Docker executors (C-006), Git CAS/quarantine kernels, OpenSpec, SQLite state machines, MCP, A2UI, RAG, Vector DBs |
+| 🏛️ **Architecture & Monorepos** | Hexagonal Architecture, BFF, Event-Driven Architecture, Microservices, Monorepos (Nx, Bazel, pnpm workspaces, Nx Cloud) |
+| ☁️ **DevOps & Cloud** | Kubernetes (GKE, k3d), Docker, Helm, Google Cloud Platform (GCP), AWS (S3), NGINX, Linux |
+| 🚀 **Automation, CI/CD & Scripting** | GitHub Actions, Jenkins, Bash scripting, deterministic harness scripts (`harness-doctor`, `harness-preflight`), automated semantic releases, Husky, lint-staged, commitlint |
+| 📨 **Messaging, Queues & Cache** | Apache Kafka, Redis, RabbitMQ, BullMQ, WebSockets (`ws`) |
+| 🧪 **Testing & Quality Assurance** | Vitest, Jest, Playwright, Storybook, Chromatic, MSW (Mock Service Worker), Supertest, Testing Library, JUnit 5, Mockito, SonarQube |
+| 🔍 **Linters & Code Analysis** | ESLint, Biome, Oxlint, Stylelint, Prettier, Knip, Depcheck, jscpd |
+| 📊 **Observability & Telemetry** | Grafana Faro, Prometheus, Micrometer, Jaeger, Sentry, Loki |
 
 </details>
 
